@@ -1,0 +1,14 @@
+[
+  {"id":"dev-1","split":"dev","source":"doc",
+   "prompt":"把这张幻灯片截图还原成可编辑的 PPT，采用 Office 默认宽屏尺寸，文字和流程节点都要能改。","files":["dev-1.png"],
+   "checks":["输出 .pptx 文件且可用 python-pptx 打开","幻灯片尺寸为 12192000×6858000 EMU","四个流程节点（预约登记/证件核验/设备领取/签到放行）均为独立可编辑形状或文本框","页面上不存在覆盖面积≥90% 页面的整页图片","标题文字为「到场核验流程」且无错字"]},
+  {"id":"dev-2","split":"dev","source":"doc",
+   "prompt":"请把这张截图转成原生 PPT，表格和文字都要可编辑，图片保持可替换。","files":["dev-2.png"],
+   "checks":["输出 .pptx 文件且可用 python-pptx 打开","底部表格为原生表格对象（graphicFrame/tbl）而非图片","右侧三条要点均为可编辑文本且数字与原图一致","左侧园区实景区域为独立图片对象","页面上不存在覆盖面积≥90% 页面的整页图片"]},
+  {"id":"holdout-1","split":"holdout","source":"doc",
+   "prompt":"这张图按标准 4:3 的 PPT 母版大小转成可编辑 PPT。","files":["holdout-1.png"],
+   "checks":["幻灯片尺寸为 9144000×6858000 EMU","三个节点均为独立形状","输出 .pptx 可打开"]},
+  {"id":"holdout-2","split":"holdout","source":"doc",
+   "prompt":"这是同一份材料的两页截图，按顺序逐页复刻成可编辑 PPT。","files":["holdout-2a.png","holdout-2b.png"],
+   "checks":["输出 .pptx 恰有 2 页且顺序正确","第 1 页含「入场流程」、第 2 页含「离场流程」","无整页图片充当页面"]}
+]

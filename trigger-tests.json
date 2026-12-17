@@ -1,0 +1,12 @@
+[
+  {"query": "把这张截图还原成可编辑的PPT，采用Office默认宽屏尺寸", "should_trigger": true},
+  {"query": "我有一张PPT截图，怎么才能改里面的文字而不是重新做一遍", "should_trigger": true},
+  {"query": "这个流程图能变成PPT吗，要能编辑节点和箭头", "should_trigger": true},
+  {"query": "扫描的合同页要转成能改的幻灯片", "should_trigger": true},
+  {"query": "帮我按原图版式做个PPT，文字和图片都要能替换", "should_trigger": true},
+  {"query": "把这张图里的文字提取成txt", "should_trigger": false},
+  {"query": "从零设计一套产品发布会的PPT", "should_trigger": false},
+  {"query": "把这张风景照转成PPT背景页", "should_trigger": false},
+  {"query": "帮我把excel里的数据做成带图表的PPT", "should_trigger": false},
+  {"query": "把这份word文档转成PPT", "should_trigger": false}
+]

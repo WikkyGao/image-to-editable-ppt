@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片转可编辑PPT"
+  short_description: "按原图还原版式，将中文文字、流程和图表重建为可编辑的 PowerPoint 对象"
+  default_prompt: "请用 $image-to-editable-ppt 将这张截图还原成可编辑的 PPT，保留原图和文字，采用 Office 默认宽屏尺寸。"
