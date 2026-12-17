@@ -33,7 +33,7 @@ ln -sfn ~/.agents/skills/image-to-editable-ppt ~/.claude/skills/image-to-editabl
 ln -sfn ~/.agents/skills/image-to-editable-ppt ~/.codex/skills/image-to-editable-ppt
 ```
 
-SkillHub：`skillhub install image-to-editable-ppt --namespace user_90addaef`
+SkillHub：`skillhub install image-to-editable-ppt-wikky --namespace user_90addaef` · 页面 https://skillhub.cn/skills/user_90addaef/image-to-editable-ppt-wikky
 
 ## 目录结构
 

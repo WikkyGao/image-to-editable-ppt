@@ -1,6 +1,6 @@
 ---
 name: image-to-editable-ppt
-slug: image-to-editable-ppt
+slug: image-to-editable-ppt-wikky
 displayName: 图片转可编辑PPT
 version: 1.0.0
 author: WikkyGao
